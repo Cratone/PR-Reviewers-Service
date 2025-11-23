@@ -1,0 +1,11 @@
+http_server:
+  address: ":8080"
+  timeout: 5s
+  idle_timeout: 60s
+  shutdown_timeout: 10s
+postgres:
+  dsn: "postgres://reviewer:reviewer@db:5432/reviewer?sslmode=disable"
+  max_conns: 10
+  run_migrations: true
+assignment:
+  reviewers_per_pr: 2
